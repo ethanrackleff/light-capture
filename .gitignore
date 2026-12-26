@@ -1,0 +1,25 @@
+.gradle/
+.idea/
+.kotlin/
+.signing/
+build/
+local.properties
+*.iml
+*.keystore
+*.jks
+.DS_Store
+*.aar
+*.apk
+*.so
+*.pcm
+*.env
+tool/src/main/assets/speech/
+tool/src/main/jniLibs/
+
+# Keep private local notes, pairing data and signing material out of Git.
+*.note
+notion.v1
+*.p12
+*.pem
+*.key
+*.qr
