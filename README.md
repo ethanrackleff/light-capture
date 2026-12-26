@@ -2,13 +2,13 @@
 
 Speak a thought or type a note. Capture transcribes English on your phone, keeps a local draft and appends the text to a Notion page you choose when you tap **Send**. Recording and writing work offline.
 
-**[Download Capture](https://github.com/ethanrackleff/light-capture/releases/latest)** · [Install on your LP3](#install-on-your-lp3) · [Connect Notion](#connect-notion) · [Watch the demo](docs/Capture-demo.mp4)
+**[Download Capture](https://github.com/ethanrackleff/light-capture/releases/latest)** · [Install on your LP3](#install-on-your-lp3) · [Connect Notion](#connect-notion) 
 
 <p align="center">
   <a href="docs/Capture-demo.mp4"><img src="docs/demo.gif" width="360" alt="Capture recording, transcribing and sending a sample note, then sending two drafts"></a>
 </p>
 
-<p align="center"><a href="docs/Capture-demo.mp4">Watch the silent demo</a> · 25 seconds · Light SDK preview with sample notes</p>
+25 seconds · Light SDK preview with sample notes</p>
 
 ## Install on your LP3
 
